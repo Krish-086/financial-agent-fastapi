@@ -2,6 +2,12 @@
 
 A financial research application built with **FastAPI, LangGraph, and Groq** that researches public companies over a specified period and generates structured reports using web search and source extraction. It includes a responsive web interface and a REST API.
 
+## Live Demo
+
+**Try the application:** https://financial-agent-fastapi.onrender.com
+
+**API Documentation:** https://financial-agent-fastapi.onrender.com/docs
+
 ## Features
 
 - Automated research planning using LangGraph and Groq.
@@ -160,9 +166,14 @@ External LLM calls and web searches are mocked during these tests.
 
 ## Deployment
 
-The application has not yet been deployed.
+The application is deployed on **Render** and is publicly accessible.
 
-For deployment, configure `GROQ_API_KEY` and `GROQ_MODEL` through your hosting platform's environment-variable settings rather than committing a `.env` file.
+- **Live Application:** https://financial-agent-fastapi.onrender.com
+- **API Documentation:** https://financial-agent-fastapi.onrender.com/docs
+
+The application uses Render's free web service tier. Free instances spin down after periods of inactivity, so the first request after inactivity may take some time to complete.
+
+Environment variables (`GROQ_API_KEY` and `GROQ_MODEL`) are configured securely through Render's dashboard and are not stored in the repository.
 
 ## Disclaimer
 
